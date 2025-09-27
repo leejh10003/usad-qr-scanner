@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import QRCodeScanner from './components/QRCodeScanner';
 import './App.css'; // 기본 스타일링을 위해 App.css를 가져옴
 
@@ -14,7 +14,7 @@ function App() {
   };
 
   // 스캔 실패 시 실행될 함수 (선택적)
-  const handleScanFailure = (error: string) => {
+  const handleScanFailure = (_: string) => {
     // console.error(`스캔 실패: ${error}`);
   };
 

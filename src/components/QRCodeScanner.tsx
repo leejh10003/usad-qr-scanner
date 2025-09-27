@@ -22,7 +22,7 @@ const QRCodeScanner: React.FC<QRCodeScannerProps> = ({ onScanSuccess, onScanFail
             fps: 10,
             qrbox: { width: 250, height: 250 },
           },
-          (decodedText, decodedResult) => {
+          (decodedText, _) => {
             onScanSuccess(decodedText);
           },
           (errorMessage) => {
